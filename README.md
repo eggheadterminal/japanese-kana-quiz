@@ -37,9 +37,7 @@ How to Run
    ```bash
    python kana_quiz.py
    ```
-
-   Depending on your system, you may need to use `python3` instead.
-
+   
 4. Choose a quiz mode and enter the romaji corresponding to each kana character.
 
 Purpose
